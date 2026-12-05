@@ -23,7 +23,7 @@
 
 ## Overview
 
-**VentrIQ** is an educational cardiovascular data assessment web application developed for the **CS 105 Machine Learning Final Project (BSCS 4B)**. The frontend is built with **React, TypeScript, and Vite** and is designed around the **UCI Heart Disease — Cleveland** dataset.
+**VentrIQ** is an educational cardiovascular data assessment web application developed for the **CS 105 Data Science V - Final Project (BSCS 4B)**. The frontend is built with **React, TypeScript, and Vite** and is designed around the **UCI Heart Disease — Cleveland** dataset.
 
 The application provides an interface for entering cardiovascular-related features, submitting an assessment to the project API, and presenting the returned model output. Supporting model information is supplied through a validated model card.
 
