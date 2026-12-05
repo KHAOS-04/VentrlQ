@@ -1,0 +1,401 @@
+{
+  "sklearn_version": "1.6.1",
+  "selected_model": "Logistic Regression (tuned)",
+  "selection_reason": "Logistic Regression had the highest cross-validated macro F1 (0.849 +/- 0.028) among the tuned finalists (Logistic Regression, Random Forest, XGBoost). Selection used only the training set; the test set was used once, afterwards.",
+  "models": [
+    {
+      "name": "Logistic Regression (baseline)",
+      "is_baseline": true,
+      "tuned": false,
+      "cv_f1_macro_mean": 0.8404276629230377,
+      "cv_f1_macro_std": 0.01686688708289869,
+      "cv_accuracy_mean": 0.8428571428571429,
+      "cv_roc_auc_mean": 0.9065251173946827
+    },
+    {
+      "name": "Decision Tree",
+      "is_baseline": false,
+      "tuned": false,
+      "cv_f1_macro_mean": 0.7267231832969958,
+      "cv_f1_macro_std": 0.04609224420793368,
+      "cv_accuracy_mean": 0.7314625850340135,
+      "cv_roc_auc_mean": 0.7902818598470772
+    },
+    {
+      "name": "KNN",
+      "is_baseline": false,
+      "tuned": false,
+      "cv_f1_macro_mean": 0.7984120823565227,
+      "cv_f1_macro_std": 0.04046646557105887,
+      "cv_accuracy_mean": 0.8016156462585033,
+      "cv_roc_auc_mean": 0.8804001554001554
+    },
+    {
+      "name": "SVM (RBF)",
+      "is_baseline": false,
+      "tuned": false,
+      "cv_f1_macro_mean": 0.8142720088044701,
+      "cv_f1_macro_std": 0.022549681705077314,
+      "cv_accuracy_mean": 0.8180272108843537,
+      "cv_roc_auc_mean": 0.8866248887988017
+    },
+    {
+      "name": "Random Forest",
+      "is_baseline": false,
+      "tuned": false,
+      "cv_f1_macro_mean": 0.8104977228285499,
+      "cv_f1_macro_std": 0.019173829533132233,
+      "cv_accuracy_mean": 0.8139455782312925,
+      "cv_roc_auc_mean": 0.8934405369187978
+    },
+    {
+      "name": "Gradient Boosting",
+      "is_baseline": false,
+      "tuned": false,
+      "cv_f1_macro_mean": 0.8038505953843466,
+      "cv_f1_macro_std": 0.021804601374393533,
+      "cv_accuracy_mean": 0.8058673469387754,
+      "cv_roc_auc_mean": 0.8540612366699323
+    },
+    {
+      "name": "XGBoost",
+      "is_baseline": false,
+      "tuned": false,
+      "cv_f1_macro_mean": 0.762099382766403,
+      "cv_f1_macro_std": 0.03185178496134874,
+      "cv_accuracy_mean": 0.7642006802721089,
+      "cv_roc_auc_mean": 0.8623154623154623
+    },
+    {
+      "name": "Logistic Regression (tuned)",
+      "is_baseline": false,
+      "tuned": true,
+      "cv_f1_macro_mean": 0.8489456985597172,
+      "cv_f1_macro_std": 0.027453828935629518,
+      "cv_accuracy_mean": 0.8510204081632653,
+      "cv_roc_auc_mean": 0.9038275733927907,
+      "tuning": {
+        "method": "GridSearchCV, stratified 5-fold, scoring = macro F1",
+        "params_searched": {
+          "C": [
+            0.01,
+            0.05,
+            0.1,
+            0.5,
+            1,
+            5,
+            10,
+            50,
+            100
+          ]
+        },
+        "best_params": {
+          "C": 10
+        }
+      }
+    },
+    {
+      "name": "Random Forest (tuned)",
+      "is_baseline": false,
+      "tuned": true,
+      "cv_f1_macro_mean": 0.8316147524185549,
+      "cv_f1_macro_std": 0.03112217096403376,
+      "cv_accuracy_mean": 0.8345238095238094,
+      "cv_roc_auc_mean": 0.9005360179273222,
+      "tuning": {
+        "method": "GridSearchCV, stratified 5-fold, scoring = macro F1",
+        "params_searched": {
+          "max_depth": [
+            3,
+            5,
+            8,
+            null
+          ],
+          "min_samples_leaf": [
+            1,
+            3,
+            5
+          ],
+          "max_features": [
+            "sqrt",
+            0.5
+          ]
+        },
+        "best_params": {
+          "max_depth": 5,
+          "max_features": "sqrt",
+          "min_samples_leaf": 5
+        }
+      }
+    },
+    {
+      "name": "XGBoost (tuned)",
+      "is_baseline": false,
+      "tuned": true,
+      "cv_f1_macro_mean": 0.8267648584601757,
+      "cv_f1_macro_std": 0.028655975848017497,
+      "cv_accuracy_mean": 0.8303571428571429,
+      "cv_roc_auc_mean": 0.8918583831627311,
+      "tuning": {
+        "method": "GridSearchCV, stratified 5-fold, scoring = macro F1",
+        "params_searched": {
+          "n_estimators": [
+            100,
+            200
+          ],
+          "max_depth": [
+            2,
+            3,
+            4
+          ],
+          "learning_rate": [
+            0.03,
+            0.1
+          ],
+          "subsample": [
+            0.8,
+            1.0
+          ]
+        },
+        "best_params": {
+          "learning_rate": 0.03,
+          "max_depth": 2,
+          "n_estimators": 100,
+          "subsample": 0.8
+        }
+      }
+    }
+  ],
+  "validation": {
+    "method": "Stratified 5-fold cross-validation on the training set, then one evaluation on the held-out test set",
+    "n_splits": 5,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "test_metrics": {
+    "accuracy": 0.8524590163934426,
+    "roc_auc": 0.9534632034632036,
+    "n_test": 61,
+    "per_class": {
+      "0": {
+        "precision": 0.9,
+        "recall": 0.8181818181818182,
+        "f1": 0.8571428571428571,
+        "support": 33
+      },
+      "1": {
+        "precision": 0.8064516129032258,
+        "recall": 0.8928571428571429,
+        "f1": 0.847457627118644,
+        "support": 28
+      }
+    },
+    "macro": {
+      "precision": 0.853225806451613,
+      "recall": 0.8555194805194806,
+      "f1": 0.8523002421307506
+    }
+  },
+  "confusion_matrix": [
+    [
+      27,
+      6
+    ],
+    [
+      3,
+      25
+    ]
+  ],
+  "roc_curve": {
+    "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      0.030303030303030304,
+      0.030303030303030304,
+      0.06060606060606061,
+      0.06060606060606061,
+      0.18181818181818182,
+      0.18181818181818182,
+      0.30303030303030304,
+      0.30303030303030304,
+      1.0
+    ],
+    "tpr": [
+      0.0,
+      0.03571428571428571,
+      0.25,
+      0.25,
+      0.7857142857142857,
+      0.7857142857142857,
+      0.8928571428571429,
+      0.8928571428571429,
+      0.9642857142857143,
+      0.9642857142857143,
+      1.0,
+      1.0
+    ]
+  },
+  "global_importance": [
+    {
+      "feature": "ca",
+      "mean_abs_shap": 1.328919448574478
+    },
+    {
+      "feature": "sex",
+      "mean_abs_shap": 0.7636437404784848
+    },
+    {
+      "feature": "cp",
+      "mean_abs_shap": 0.7588178969959196
+    },
+    {
+      "feature": "thal",
+      "mean_abs_shap": 0.6700397451939356
+    },
+    {
+      "feature": "slope",
+      "mean_abs_shap": 0.6401741219032043
+    },
+    {
+      "feature": "thalach",
+      "mean_abs_shap": 0.3129393272795583
+    },
+    {
+      "feature": "trestbps",
+      "mean_abs_shap": 0.28806015827028997
+    },
+    {
+      "feature": "exang",
+      "mean_abs_shap": 0.2579673145244199
+    },
+    {
+      "feature": "restecg",
+      "mean_abs_shap": 0.21874643965754167
+    },
+    {
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.19055175038734196
+    },
+    {
+      "feature": "chol",
+      "mean_abs_shap": 0.16889958745992054
+    },
+    {
+      "feature": "fbs",
+      "mean_abs_shap": 0.0828345777348403
+    },
+    {
+      "feature": "age",
+      "mean_abs_shap": 0.08139910865350976
+    }
+  ],
+  "dataset": {
+    "source": "UCI Heart Disease (Cleveland), id 45",
+    "n_records_raw": 303,
+    "n_records_clean": 303,
+    "n_train": 242,
+    "n_test": 61,
+    "class_counts": {
+      "0": 164,
+      "1": 139
+    }
+  },
+  "preprocessing": {
+    "steps": [
+      "Binarize target (num > 0 -> 1)",
+      "Numeric + binary + ordinal (age, trestbps, chol, thalach, oldpeak, ca, sex, fbs, exang): median imputation, then standard scaling",
+      "Nominal (cp, restecg, slope, thal): most-frequent imputation, then one-hot encoding",
+      "All steps fitted on the training set only, inside one scikit-learn Pipeline",
+      "Feature selection/engineering tested; no benefit, so all 13 original features are kept"
+    ],
+    "missing_values": "6 values were missing (ca: 4, thal: 2). Nothing was dropped; ca uses the median, thal the most frequent value, fitted on training data."
+  },
+  "coverage": {
+    "age": {
+      "min": 29.0,
+      "max": 77.0
+    },
+    "trestbps": {
+      "min": 94.0,
+      "max": 200.0
+    },
+    "chol": {
+      "min": 126.0,
+      "max": 564.0
+    },
+    "thalach": {
+      "min": 71.0,
+      "max": 202.0
+    },
+    "oldpeak": {
+      "min": 0.0,
+      "max": 6.2
+    }
+  },
+  "samples": [
+    {
+      "id": 1,
+      "label": 0,
+      "predicted": 0,
+      "score": 0.21974049187324782,
+      "values": {
+        "age": 59.0,
+        "sex": 1.0,
+        "cp": 4.0,
+        "trestbps": 138.0,
+        "chol": 271.0,
+        "fbs": 0.0,
+        "restecg": 2.0,
+        "thalach": 182.0,
+        "exang": 0.0,
+        "oldpeak": 0.0,
+        "slope": 1.0,
+        "ca": 0.0,
+        "thal": 3.0
+      }
+    },
+    {
+      "id": 2,
+      "label": 1,
+      "predicted": 1,
+      "score": 0.7710115327397837,
+      "values": {
+        "age": 35.0,
+        "sex": 1.0,
+        "cp": 4.0,
+        "trestbps": 126.0,
+        "chol": 282.0,
+        "fbs": 0.0,
+        "restecg": 2.0,
+        "thalach": 156.0,
+        "exang": 1.0,
+        "oldpeak": 0.0,
+        "slope": 1.0,
+        "ca": 0.0,
+        "thal": 7.0
+      }
+    },
+    {
+      "id": 3,
+      "label": 0,
+      "predicted": 1,
+      "score": 0.5405973415881764,
+      "values": {
+        "age": 66.0,
+        "sex": 1.0,
+        "cp": 4.0,
+        "trestbps": 160.0,
+        "chol": 228.0,
+        "fbs": 0.0,
+        "restecg": 2.0,
+        "thalach": 138.0,
+        "exang": 0.0,
+        "oldpeak": 2.3,
+        "slope": 1.0,
+        "ca": 0.0,
+        "thal": 6.0
+      }
+    }
+  ]
+}
