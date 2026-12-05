@@ -1,0 +1,167 @@
+.inputVisual {
+  display: grid;
+  gap: 7px;
+  width: 100%;
+  max-width: 420px;
+}
+.inputRow {
+  display: grid;
+  grid-template-columns: 112px 1fr 18px;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--color-on-dark-muted);
+}
+.inputLabel {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.inputTrack {
+  position: relative;
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(220, 232, 240, 0.08);
+  overflow: hidden;
+}
+.inputFill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, rgba(105, 213, 204, 0.35), #69d5cc);
+  transform-origin: left;
+}
+.inputCheck {
+  color: var(--color-teal);
+  font-size: 12px;
+}
+
+.analysisVisual {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+}
+.svgLabel {
+  fill: #ffffff;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+}
+.svgSmall {
+  fill: rgba(220, 232, 240, 0.7);
+  font-family: var(--font-body);
+  font-size: 11px;
+}
+
+.resultVisual {
+  display: grid;
+  gap: 18px;
+  width: 100%;
+  max-width: 420px;
+  padding: 22px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(220, 232, 240, 0.14);
+  background: rgba(16, 29, 48, 0.55);
+}
+.resultNote {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-on-dark-faint);
+}
+.resultHead {
+  display: grid;
+  gap: 8px;
+}
+.ghostLine {
+  display: block;
+  height: 9px;
+  border-radius: 5px;
+  background: rgba(220, 232, 240, 0.16);
+}
+.scoreAxis {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--color-on-dark-faint);
+}
+.scoreTrack {
+  position: relative;
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, rgba(105, 213, 204, 0.25), rgba(50, 127, 160, 0.55));
+}
+.scoreMarker {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(105, 213, 204, 0.25);
+  transform: translate(-50%, -50%);
+}
+.divBars {
+  display: grid;
+  gap: 9px;
+}
+.divRow {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  align-items: center;
+  gap: 10px;
+}
+.divTrack {
+  position: relative;
+  height: 10px;
+}
+.divAxis {
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  bottom: -4px;
+  width: 1px;
+  background: rgba(220, 232, 240, 0.25);
+}
+.divPos,
+.divNeg {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  border-radius: 3px;
+}
+.divPos {
+  background: #4a9ac0;
+}
+.divNeg {
+  background: var(--color-teal);
+}
+.legend {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--color-on-dark-muted);
+}
+.legend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+.legNeg {
+  background: var(--color-teal);
+}
+.legPos {
+  background: #4a9ac0;
+}
+
+.motif {
+  width: 100%;
+  max-width: 180px;
+  height: 64px;
+  overflow: visible;
+}
