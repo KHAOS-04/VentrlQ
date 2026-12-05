@@ -1,0 +1,9 @@
+# scikit-learn MUST be the version printed by the notebook's last cell (it saved pipeline.joblib)
+fastapi
+uvicorn[standard]
+pydantic>=2
+pandas
+numpy
+joblib
+scikit-learn==1.6.1
+shap
