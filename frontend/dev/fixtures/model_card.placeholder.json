@@ -1,0 +1,92 @@
+{
+  "_comment": "DEVELOPMENT PLACEHOLDER. Every number below is made up to check layouts. It is never bundled in production and the site shows a 'Development data' banner while it is in use. Replace with the real model_card.json exported by the notebook (src/data/model_card.json).",
+  "selected_model": "Algorithm B (placeholder)",
+  "selection_reason": "Placeholder text. The real reason comes from the notebook's validation results. This sentence only shows where the two-sentence justification will appear.",
+  "models": [
+    {
+      "name": "Logistic Regression (placeholder)",
+      "is_baseline": true,
+      "cv_f1_macro_mean": 0.8,
+      "cv_f1_macro_std": 0.04,
+      "tuning": { "method": "Grid search (placeholder)", "params_searched": { "C": [0.1, 1, 10] }, "best_params": { "C": 1 } }
+    },
+    {
+      "name": "Algorithm B (placeholder)",
+      "is_baseline": false,
+      "cv_f1_macro_mean": 0.85,
+      "cv_f1_macro_std": 0.03,
+      "tuning": { "method": "Grid search (placeholder)", "params_searched": { "n_estimators": [100, 300], "max_depth": [3, 5, null] }, "best_params": { "n_estimators": 300, "max_depth": 5 } }
+    },
+    {
+      "name": "Algorithm C (placeholder)",
+      "is_baseline": false,
+      "cv_f1_macro_mean": 0.75,
+      "cv_f1_macro_std": 0.05,
+      "tuning": { "method": "Randomized search (placeholder)", "params_searched": { "kernel": ["linear", "rbf"], "C": [0.1, 1, 10] }, "best_params": { "kernel": "rbf", "C": 1 } }
+    }
+  ],
+  "validation": {
+    "method": "Stratified 5-fold cross-validation on the training set, then one evaluation on the held-out test set",
+    "n_splits": 5,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "test_metrics": {
+    "accuracy": 0.85,
+    "roc_auc": 0.9,
+    "n_test": 60,
+    "per_class": {
+      "0": { "precision": 0.85, "recall": 0.9, "f1": 0.87, "support": 32 },
+      "1": { "precision": 0.85, "recall": 0.8, "f1": 0.82, "support": 28 }
+    },
+    "macro": { "precision": 0.85, "recall": 0.85, "f1": 0.85 }
+  },
+  "confusion_matrix": [[29, 3], [6, 22]],
+  "roc_curve": {
+    "fpr": [0, 0, 0.05, 0.1, 0.15, 0.25, 0.4, 0.6, 1],
+    "tpr": [0, 0.4, 0.6, 0.75, 0.82, 0.9, 0.95, 0.98, 1]
+  },
+  "global_importance": [
+    { "feature": "ca", "mean_abs_shap": 0.6 },
+    { "feature": "thal", "mean_abs_shap": 0.55 },
+    { "feature": "cp", "mean_abs_shap": 0.5 },
+    { "feature": "oldpeak", "mean_abs_shap": 0.4 },
+    { "feature": "thalach", "mean_abs_shap": 0.35 },
+    { "feature": "exang", "mean_abs_shap": 0.3 },
+    { "feature": "slope", "mean_abs_shap": 0.25 },
+    { "feature": "sex", "mean_abs_shap": 0.2 },
+    { "feature": "age", "mean_abs_shap": 0.15 },
+    { "feature": "trestbps", "mean_abs_shap": 0.1 },
+    { "feature": "chol", "mean_abs_shap": 0.08 },
+    { "feature": "restecg", "mean_abs_shap": 0.05 },
+    { "feature": "fbs", "mean_abs_shap": 0.02 }
+  ],
+  "dataset": {
+    "name": "Heart Disease (Cleveland subset)",
+    "source": "UCI Machine Learning Repository, dataset id 45",
+    "n_records_raw": 303,
+    "n_records_clean": 300,
+    "n_train": 240,
+    "n_test": 60
+  },
+  "preprocessing": {
+    "steps": [
+      "Placeholder step 1: missing-value handling",
+      "Placeholder step 2: one-hot encoding of categorical features",
+      "Placeholder step 3: scaling of numeric features"
+    ],
+    "missing_values": "Placeholder. The notebook will describe how missing ca and thal values were handled."
+  },
+  "coverage": {
+    "age": { "min": 29, "max": 77 },
+    "trestbps": { "min": 94, "max": 200 },
+    "chol": { "min": 126, "max": 564 },
+    "thalach": { "min": 71, "max": 202 },
+    "oldpeak": { "min": 0, "max": 6.2 }
+  },
+  "samples": [
+    { "id": 1, "label": 0, "values": { "age": 63, "sex": 1, "cp": 1, "trestbps": 145, "chol": 233, "fbs": 1, "restecg": 2, "thalach": 150, "exang": 0, "oldpeak": 2.3, "slope": 3, "ca": 0, "thal": 6 } },
+    { "id": 2, "label": 1, "values": { "age": 67, "sex": 1, "cp": 4, "trestbps": 160, "chol": 286, "fbs": 0, "restecg": 2, "thalach": 108, "exang": 1, "oldpeak": 1.5, "slope": 2, "ca": 3, "thal": 3 } },
+    { "id": 3, "label": 0, "values": { "age": 41, "sex": 0, "cp": 2, "trestbps": 130, "chol": 204, "fbs": 0, "restecg": 2, "thalach": 172, "exang": 0, "oldpeak": 1.4, "slope": 1, "ca": 0, "thal": 3 } }
+  ]
+}
