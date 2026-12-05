@@ -186,6 +186,27 @@ The frontend is configured for deployment on **Vercel** with the following setti
 
 `vercel.json` rewrites application paths to `index.html` so routes such as `/results` continue to work when refreshed. Values prefixed with `VITE_` are exposed to the browser; **never place secrets in frontend environment variables**.
 
+### Live deployment
+
+| Part | Platform | URL |
+|---|---|---|
+| Frontend | Vercel | https://ventrlq.vercel.app |
+| Backend API | Render | https://ventriq-api.onrender.com |
+
+### Backend (Render)
+
+| Setting | Value |
+|---|---|
+| Root directory | `backend/` |
+| Build command | `pip install -r requirements.txt` |
+| Start command | `uvicorn app.main:app --host 0.0.0.0 --port $PORT` |
+| Environment variables | `PYTHON_VERSION` = `3.11.9`, `ALLOWED_ORIGINS` = the Vercel URL |
+
+These settings are also written in `render.yaml`.
+
+**Deploy order:** Render, then Vercel, then set `ALLOWED_ORIGINS` on Render.
+The first request on Render's free plan can take up to a minute while the service wakes up.
+
 ## Dataset reference
 
 Janosi, A., Steinbrunn, W., Pfisterer, M., & Detrano, R. (1989). *Heart Disease* [Dataset]. UCI Machine Learning Repository. [https://doi.org/10.24432/C52P4X](https://doi.org/10.24432/C52P4X) (CC BY 4.0).
