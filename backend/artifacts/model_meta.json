@@ -1,0 +1,19 @@
+{
+  "model_name": "Logistic Regression (tuned)",
+  "sklearn_version": "1.6.1",
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ]
+}
