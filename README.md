@@ -214,5 +214,5 @@ Janosi, A., Steinbrunn, W., Pfisterer, M., & Detrano, R. (1989). *Heart Disease*
 ---
 
 <div align="center">
-  <sub>VentrIQ · CS 105 Machine Learning Final Project · BSCS 4B</sub>
+  <sub>VentrIQ · CS 105 Data Science Final Project · BSCS 4B</sub>
 </div>
