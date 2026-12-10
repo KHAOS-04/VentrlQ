@@ -19,13 +19,13 @@
   <img alt="Vercel" src="https://img.shields.io/badge/Deployment-Vercel-black?logo=vercel&logoColor=white">
 </p>
 
-Submitted By:
-Kia I. Soguilon
-Kaye C. Emperado
-Jean Pearl Aurora Labrador
-Jose Mediavilla
-Lyanne Jover
-Kim Tionson
+Submitted By:<br>
+Kia I. Soguilon,
+Kaye C. Emperado,
+Jean Pearl Aurora Labrador,
+Jose Mediavilla,
+Lyanne Jover,
+Kim Tionson,
 
 ---
 
