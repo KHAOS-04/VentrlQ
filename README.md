@@ -19,14 +19,6 @@
   <img alt="Vercel" src="https://img.shields.io/badge/Deployment-Vercel-black?logo=vercel&logoColor=white">
 </p>
 
-Submitted By:<br>
-Kia I. Soguilon,
-Kaye C. Emperado,
-Jean Pearl Aurora Labrador,
-Jose Mediavilla,
-Lyanne Jover,
-Kim Tionson,
-
 ---
 
 ## Overview
@@ -37,6 +29,9 @@ The application provides an interface for entering cardiovascular-related featur
 
 > **Important notice**  
 > VentrIQ is an academic machine-learning prototype developed for educational and research demonstration purposes. It is not a medical device and does not provide a medical diagnosis. Its predictions must not be used to make treatment or emergency-care decisions. Consult a qualified healthcare professional for medical concerns.
+
+Submitted By (BSCS 4B):<br>
+Kia I. Soguilon, Kaye C. Emperado, Jean Pearl Aurora Labrador, Jose Mediavilla, Lyanne Jover, Kim Tionson,
 
 ## Project at a glance
 
